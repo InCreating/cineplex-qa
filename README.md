@@ -16,8 +16,9 @@ cineplex-qa/
 ├── docs/
 │   ├── test-strategy.md
 │   └── test-plan.md
-├── test-cases/              # по модулям
-└── automation/              # Playwright, добавится в 4-м месяце
+├── test-cases/              # login, registration, film-selection, program, seat-selection, header
+├── test-results/            # результаты прогонов и скриншоты по модулям
+└── automation/              # Playwright, старт в 3-м месяце практики
 ```
 
 ## Документация
@@ -27,7 +28,11 @@ cineplex-qa/
 
 ## Тест-кейсы
 
-Находятся в `test-cases/`, сгруппированы по модулям: авторизация/регистрация, флоу покупки билета, Program, второстепенные модули.
+Находятся в `test-cases/`, сгруппированы по модулям: авторизация, регистрация, выбор фильма, Program, выбор мест и Header.
+
+## Результаты тестирования
+
+Отчёты по прогонам и скриншоты находятся в `test-results/`, сгруппированы по тем же модулям.
 
 ## Баги
 
@@ -61,7 +66,7 @@ cineplex-qa/
 
 ## Автоматизация
 
-`automation/` — Playwright + Page Object Model, регрессионный набор для критичного флоу, отчетность через HTML reporter/Allure. Добавляется в 4-м месяце практики.
+`automation/` — Playwright + Page Object Model, регрессионный набор для критичного флоу, отчетность через HTML reporter/Allure. Разработка начинается в 3-м месяце и завершается в 4-м месяце практики.
 
 ## Автор
 

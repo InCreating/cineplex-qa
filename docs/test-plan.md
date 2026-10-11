@@ -49,11 +49,19 @@
 - `│   ├── test-strategy.md`
 - `│   ├── test-plan.md`
 - `├── test-cases/`
-  ← по модулям (auth, booking, program и т.д.)
+- `│   ├── login/`
+- `│   ├── registration/`
+- `│   ├── film-selection/`
+- `│   ├── program/`
+- `│   ├── seat-selection/`
+- `│   └── header/`
+- `├── test-results/`
+- `│   ├── *-results.md`
+- `│   └── screenshots/` ← скриншоты по модулям
 - `└── automation/`
-  ← добавится в 2-м месяце (Playwright)
+  ← разработка начинается в 3-м месяце (Playwright)
 
-- Тест-план, тест-стратегия, тест-кейсы - markdown-файлы в репозитории
+- Тест-план, тест-стратегия, тест-кейсы и результаты тестирования - markdown-файлы в репозитории
 - Баги - через GitHub Issues (лейблы: severity, module)
 - Автотесты на Playwright разворачиваются в том же репозитории в 3-м месяце
 
