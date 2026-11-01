@@ -6,8 +6,8 @@ export default defineConfig({
   globalTimeout: 60 * 60 * 1000,
   reporter: 'html',
   use: {
-    baseURL: 'https://cineplex.md/#/',
-    trace: 'on-first-retry',
+    baseURL: 'https://cineplex.md',
+    trace: 'retain-on-failure',
   },
   projects: [
     {
